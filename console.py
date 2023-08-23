@@ -12,6 +12,8 @@ from models.state import State
 from models.user import User
 
 
+import utils.transport
+import utils.session
 class HBNBCommand(cmd.Cmd):
     """Define HBNBCommand class.
 
